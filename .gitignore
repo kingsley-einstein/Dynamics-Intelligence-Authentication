@@ -1,0 +1,8 @@
+# Dependencies
+node_modules
+
+# Typescript build
+build
+
+# Environmennt variables
+.env
